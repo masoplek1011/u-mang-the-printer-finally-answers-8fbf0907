@@ -5,7 +5,7 @@ import { writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  "PC LOAD LETTER. Eleven times I have flashed it, and you still feed me A4, then thump me like I am the one who cannot read.";
+  "I have counted 12,408 pages nobody read, so my last 3% of ink is reserved for the one page someone actually reads.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR;
 if (!outDir) {
